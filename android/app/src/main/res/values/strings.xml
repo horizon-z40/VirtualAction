@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">VirtualAction</string>
+    <string name="accessibility_service_label">VirtualAction Tap Service</string>
+    <string name="accessibility_service_description">Allows VirtualAction to perform one configured tap when requested from your Mac.</string>
+</resources>

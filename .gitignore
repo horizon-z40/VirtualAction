@@ -1,0 +1,16 @@
+.DS_Store
+
+# Android / Gradle
+android/.gradle/
+android/local.properties
+android/**/build/
+
+# SwiftPM / app bundles
+mac/.build/
+mac/dist/
+
+# IDEs
+.idea/
+*.iml
+*.xcuserdata/
+DerivedData/
